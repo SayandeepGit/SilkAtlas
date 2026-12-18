@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="SilkAtlas — Spider and silkmoth protein database">
+<defs><linearGradient id="bg" x2="1" y2=".3"><stop stop-color="#08232f"/><stop offset="1" stop-color="#074652"/></linearGradient><linearGradient id="strand"><stop stop-color="#66e4cd" stop-opacity="0"/><stop offset=".54" stop-color="#63dac7"/><stop offset="1" stop-color="#bdfff5"/></linearGradient></defs>
+<rect width="1200" height="300" fill="url(#bg)"/>
+<g fill="none" stroke="url(#strand)"><path stroke-width="1.7" opacity=".85" d="M470 200 C750 -350 835 540 1230 -95"/>
+<path stroke-width="0.9" opacity=".48" d="M470 202 C750 -343 835 532 1230 -91"/>
+<path stroke-width="0.9" opacity=".48" d="M470 204 C750 -336 835 524 1230 -87"/>
+<path stroke-width="0.9" opacity=".48" d="M470 206 C750 -329 835 516 1230 -83"/>
+<path stroke-width="0.9" opacity=".48" d="M470 208 C750 -322 835 508 1230 -79"/>
+<path stroke-width="0.9" opacity=".48" d="M470 210 C750 -315 835 500 1230 -75"/>
+<path stroke-width="0.9" opacity=".48" d="M470 212 C750 -308 835 492 1230 -71"/>
+<path stroke-width="0.9" opacity=".48" d="M470 214 C750 -301 835 484 1230 -67"/>
+<path stroke-width="0.9" opacity=".48" d="M470 216 C750 -294 835 476 1230 -63"/>
+<path stroke-width="0.9" opacity=".48" d="M470 218 C750 -287 835 468 1230 -59"/>
+<path stroke-width="1.7" opacity=".85" d="M470 220 C750 -280 835 460 1230 -55"/>
+<path stroke-width="0.9" opacity=".48" d="M470 222 C750 -273 835 452 1230 -51"/>
+<path stroke-width="0.9" opacity=".48" d="M470 224 C750 -266 835 444 1230 -47"/>
+<path stroke-width="0.9" opacity=".48" d="M470 226 C750 -259 835 436 1230 -43"/>
+<path stroke-width="0.9" opacity=".48" d="M470 228 C750 -252 835 428 1230 -39"/>
+<path stroke-width="0.9" opacity=".48" d="M470 230 C750 -245 835 420 1230 -35"/>
+<path stroke-width="0.9" opacity=".48" d="M470 232 C750 -238 835 412 1230 -31"/>
+<path stroke-width="0.9" opacity=".48" d="M470 234 C750 -231 835 404 1230 -27"/>
+<path stroke-width="0.9" opacity=".48" d="M470 236 C750 -224 835 396 1230 -23"/>
+<path stroke-width="0.9" opacity=".48" d="M470 238 C750 -217 835 388 1230 -19"/>
+<path stroke-width="1.7" opacity=".85" d="M470 240 C750 -210 835 380 1230 -15"/>
+<path stroke-width="0.9" opacity=".48" d="M470 242 C750 -203 835 372 1230 -11"/>
+<path stroke-width="0.9" opacity=".48" d="M470 244 C750 -196 835 364 1230 -7"/>
+<path stroke-width="0.9" opacity=".48" d="M470 246 C750 -189 835 356 1230 -3"/>
+<path stroke-width="0.9" opacity=".48" d="M470 248 C750 -182 835 348 1230 1"/>
+<path stroke-width="0.9" opacity=".48" d="M470 250 C750 -175 835 340 1230 5"/>
+<path stroke-width="0.9" opacity=".48" d="M470 252 C750 -168 835 332 1230 9"/>
+<path stroke-width="0.9" opacity=".48" d="M470 254 C750 -161 835 324 1230 13"/>
+<path stroke-width="0.9" opacity=".48" d="M470 256 C750 -154 835 316 1230 17"/>
+<path stroke-width="0.9" opacity=".48" d="M470 258 C750 -147 835 308 1230 21"/>
+<path stroke-width="1.7" opacity=".85" d="M470 260 C750 -140 835 300 1230 25"/>
+<path stroke-width="0.9" opacity=".48" d="M470 262 C750 -133 835 292 1230 29"/>
+<path stroke-width="0.9" opacity=".48" d="M470 264 C750 -126 835 284 1230 33"/>
+<path stroke-width="0.9" opacity=".48" d="M470 266 C750 -119 835 276 1230 37"/>
+<path stroke-width="0.9" opacity=".48" d="M470 268 C750 -112 835 268 1230 41"/>
+<path stroke-width="0.9" opacity=".48" d="M470 270 C750 -105 835 260 1230 45"/>
+<path stroke-width="0.9" opacity=".48" d="M470 272 C750 -98 835 252 1230 49"/>
+<path stroke-width="0.9" opacity=".48" d="M470 274 C750 -91 835 244 1230 53"/>
+<path stroke-width="0.9" opacity=".48" d="M470 276 C750 -84 835 236 1230 57"/>
+<path stroke-width="0.9" opacity=".48" d="M470 278 C750 -77 835 228 1230 61"/>
+<path stroke-width="1.7" opacity=".85" d="M470 280 C750 -70 835 220 1230 65"/>
+<path stroke-width="0.9" opacity=".48" d="M470 282 C750 -63 835 212 1230 69"/>
+<path stroke-width="0.9" opacity=".48" d="M470 284 C750 -56 835 204 1230 73"/>
+<path stroke-width="0.9" opacity=".48" d="M470 286 C750 -49 835 196 1230 77"/>
+<path stroke-width="0.9" opacity=".48" d="M470 288 C750 -42 835 188 1230 81"/>
+<path stroke-width="0.9" opacity=".48" d="M470 290 C750 -35 835 180 1230 85"/>
+<path stroke-width="0.9" opacity=".48" d="M470 292 C750 -28 835 172 1230 89"/>
+<path stroke-width="0.9" opacity=".48" d="M470 294 C750 -21 835 164 1230 93"/>
+<path stroke-width="0.9" opacity=".48" d="M470 296 C750 -14 835 156 1230 97"/>
+<path stroke-width="0.9" opacity=".48" d="M470 298 C750 -7 835 148 1230 101"/>
+<path stroke-width="1.7" opacity=".85" d="M470 300 C750 0 835 140 1230 105"/>
+<path stroke-width="0.9" opacity=".48" d="M470 302 C750 7 835 132 1230 109"/>
+<path stroke-width="0.9" opacity=".48" d="M470 304 C750 14 835 124 1230 113"/>
+<path stroke-width="0.9" opacity=".48" d="M470 306 C750 21 835 116 1230 117"/>
+<path stroke-width="0.9" opacity=".48" d="M470 308 C750 28 835 108 1230 121"/>
+<path stroke-width="0.9" opacity=".48" d="M470 310 C750 35 835 100 1230 125"/>
+<path stroke-width="0.9" opacity=".48" d="M470 312 C750 42 835 92 1230 129"/>
+<path stroke-width="0.9" opacity=".48" d="M470 314 C750 49 835 84 1230 133"/>
+<path stroke-width="0.9" opacity=".48" d="M470 316 C750 56 835 76 1230 137"/>
+<path stroke-width="0.9" opacity=".48" d="M470 318 C750 63 835 68 1230 141"/>
+<path stroke-width="1.7" opacity=".85" d="M470 320 C750 70 835 60 1230 145"/>
+<path stroke-width="0.9" opacity=".48" d="M470 322 C750 77 835 52 1230 149"/>
+<path stroke-width="0.9" opacity=".48" d="M470 324 C750 84 835 44 1230 153"/>
+<path stroke-width="0.9" opacity=".48" d="M470 326 C750 91 835 36 1230 157"/>
+<path stroke-width="0.9" opacity=".48" d="M470 328 C750 98 835 28 1230 161"/>
+<path stroke-width="0.9" opacity=".48" d="M470 330 C750 105 835 20 1230 165"/>
+<path stroke-width="0.9" opacity=".48" d="M470 332 C750 112 835 12 1230 169"/>
+<path stroke-width="0.9" opacity=".48" d="M470 334 C750 119 835 4 1230 173"/>
+<path stroke-width="0.9" opacity=".48" d="M470 336 C750 126 835 -4 1230 177"/>
+<path stroke-width="0.9" opacity=".48" d="M470 338 C750 133 835 -12 1230 181"/>
+<path stroke-width="1.7" opacity=".85" d="M470 340 C750 140 835 -20 1230 185"/>
+<path stroke-width="0.9" opacity=".48" d="M470 342 C750 147 835 -28 1230 189"/>
+<path stroke-width="0.9" opacity=".48" d="M470 344 C750 154 835 -36 1230 193"/>
+<path stroke-width="0.9" opacity=".48" d="M470 346 C750 161 835 -44 1230 197"/>
+<path stroke-width="0.9" opacity=".48" d="M470 348 C750 168 835 -52 1230 201"/>
+<path stroke-width="0.9" opacity=".48" d="M470 350 C750 175 835 -60 1230 205"/>
+<path stroke-width="0.9" opacity=".48" d="M470 352 C750 182 835 -68 1230 209"/>
+<path stroke-width="0.9" opacity=".48" d="M470 354 C750 189 835 -76 1230 213"/>
+<path stroke-width="0.9" opacity=".48" d="M470 356 C750 196 835 -84 1230 217"/>
+<path stroke-width="0.9" opacity=".48" d="M470 358 C750 203 835 -92 1230 221"/>
+<path stroke-width="1.7" opacity=".85" d="M470 360 C750 210 835 -100 1230 225"/>
+<path stroke-width="0.9" opacity=".48" d="M470 362 C750 217 835 -108 1230 229"/>
+<path stroke-width="0.9" opacity=".48" d="M470 364 C750 224 835 -116 1230 233"/>
+<path stroke-width="0.9" opacity=".48" d="M470 366 C750 231 835 -124 1230 237"/>
+<path stroke-width="0.9" opacity=".48" d="M470 368 C750 238 835 -132 1230 241"/>
+<path stroke-width="0.9" opacity=".48" d="M470 370 C750 245 835 -140 1230 245"/>
+<path stroke-width="0.9" opacity=".48" d="M470 372 C750 252 835 -148 1230 249"/>
+<path stroke-width="0.9" opacity=".48" d="M470 374 C750 259 835 -156 1230 253"/>
+<path stroke-width="0.9" opacity=".48" d="M470 376 C750 266 835 -164 1230 257"/>
+<path stroke-width="0.9" opacity=".48" d="M470 378 C750 273 835 -172 1230 261"/>
+<path stroke-width="1.7" opacity=".85" d="M470 380 C750 280 835 -180 1230 265"/>
+</g><g transform="translate(91 85) rotate(38)" fill="none" stroke="#7aebd4" stroke-width="4"><ellipse rx="28" ry="41"/><ellipse rx="18" ry="41"/><ellipse rx="8" ry="41"/></g>
+<g fill="white"><text x="150" y="111" font-family="Georgia,serif" font-size="78" font-weight="bold">SilkAtlas</text>
+<g font-family="Arial,sans-serif"><text x="54" y="165" font-size="30" fill="#d3edf1">Spider and silkmoth protein database</text>
+<path d="M55 196H518" stroke="#44707a"/>
+<text x="54" y="249" font-size="28" font-weight="bold" fill="#89efda">11,274<tspan dx="9" font-size="23" font-weight="normal" fill="white"> records</tspan></text><text x="286" y="249" font-size="28" font-weight="bold" fill="#89efda">1,118<tspan dx="9" font-size="23" font-weight="normal" fill="white"> species labels</tspan></text></g></g></svg>
